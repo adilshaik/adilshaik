@@ -1,7 +1,7 @@
 <h1 align="center">Hi <img src="https://raw.githubusercontent.com/ABSphreak/ABSphreak/master/gifs/Hi.gif" width="30px">, I am Adil Shaik </h1>
 <p align="center">
   <a href="https://www.linkedin.com/in/adil-shaik-7497a01b1/"><img src="https://img.shields.io/static/v1?label=LinkedIn&message=adil-shaik&style=flat-square&logo=LinkedIn&color=blue" alt="LinkedIn logo" /></a>
-  <a href="mailto:shaik.adil@hotmail.com"><img src="https://img.shields.io/static/v1?label=E-Mail&message=shaik.adil@hotmail.com&style=flat-square&logo=Mail.Ru&color=blue" alt="E-Mail logo" /></a>
+  <a href="mailto:im.adilshaik@gmail.com"><img src="https://img.shields.io/static/v1?label=E-Mail&message=im.adilshaik@gmail.com&style=flat-square&logo=Mail.Ru&color=blue" alt="E-Mail logo" /></a>
 </p>
 
 ## :sassy_man:  About me
